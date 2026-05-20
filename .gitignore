@@ -31,3 +31,7 @@ archive.zip
 .DS_Store
 
 .codspeed
+
+# fastapi.jobs admin UI source-build inputs
+fastapi/jobs/admin_ui/node_modules/
+fastapi/jobs/admin_ui/dist/

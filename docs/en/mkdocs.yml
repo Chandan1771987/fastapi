@@ -167,6 +167,7 @@ nav:
     - advanced/settings.md
     - advanced/openapi-callbacks.md
     - advanced/openapi-webhooks.md
+    - advanced/jobs.md
     - advanced/wsgi.md
     - advanced/generate-clients.md
     - advanced/advanced-python-types.md
