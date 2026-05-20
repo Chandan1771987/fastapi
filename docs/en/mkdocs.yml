@@ -155,6 +155,7 @@ nav:
     - advanced/using-request-directly.md
     - advanced/dataclasses.md
     - advanced/middleware.md
+    - advanced/rate-limiting.md
     - advanced/sub-applications.md
     - advanced/behind-a-proxy.md
     - advanced/templates.md
