@@ -19,3 +19,7 @@ And it's possible that for your use case, the solution is in one of them.
 You could still use most of the features in **FastAPI** with the knowledge from the main [Tutorial - User Guide](../tutorial/index.md).
 
 And the next sections assume you already read it, and assume that you know those main ideas.
+
+## Available topics { #available-topics }
+
+* [Rate Limiting](rate-limiting.md) — token-bucket rate limiting for any endpoint.
